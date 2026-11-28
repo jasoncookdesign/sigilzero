@@ -77,8 +77,8 @@ export default async function MixtapePage({ params }: ParamsPromise) {
               )}
 
               {body && (
-                <div className="text-sm leading-relaxed text-gray-200">
-                  {body}
+                <div className="whitespace-pre-line text-sm leading-relaxed text-gray-200">
+                  {body.trim()}
                 </div>
               )}
             </div>
