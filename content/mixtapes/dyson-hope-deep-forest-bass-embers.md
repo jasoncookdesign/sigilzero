@@ -29,7 +29,7 @@ Snugg - Que Rico
 Medicine Place & MixedMind - Hazard Sound
 Crawdad Sniper - Biotwang
 Nitepunk - Umbra
-Rotophonix - Sol Good
+Sol Good - Rotophonix
 Mr. Bill & kLL sMTH - Useless & Nasty
 Contra - Double
 Skope - Dutty VIP
