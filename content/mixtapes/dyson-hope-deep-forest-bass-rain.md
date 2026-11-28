@@ -20,4 +20,33 @@ active: true
 related_releases: []
 ---
 
-Part 2 of the two-part Deep Forest Bass mixtape. Rain is 52 minutes of bass music from Dyson Hope, with tracks from Mfinity, Swomp, Chmura, Saturna, Daggz, Orenda, and more.
+The lighter side of psychedelic bass music.
+
+Swomp - The Runestone
+Swomp - 5 AM
+Equanimous - Everything
+Ashez & Gallium - Headway
+Toy Box - Morph
+Daggz, Ooga & Chmura - Eternal
+Mfinity & Swomp - Falling Up
+Saturna & Contra - What I Can Do (Mfinity Remix)
+John Teed - The Jungle
+Yoko - Y-Axis
+Mfinity - Altitude
+Skysia - Like This
+Daggz & Pheel - Mystery Schools
+Ashez - Sound (Chmura Remix)
+Mfinity - Chasm
+Saturna - Luna
+Habitaat - Energy
+Lowcation - Pulse
+Chmura & Saturna - Kodama
+Orenda - Nocturne
+illoh & Mfinity - Mindstate
+Orenda - Twilight Pulse
+Dagz & Lowcation - Pleiadians
+illoh - Canmore Ceremony
+illoh - Canmore Ceremony (Orenda Remix)
+Contra - Shantique
+Equanimous & Traveling Waves - Activation (432Hz)
+Allen Mock - Boom

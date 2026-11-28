@@ -13,11 +13,40 @@ duration_minutes: 54
 genres: 
   - "Bass Music"
 moods: 
-  - "energetic"
+  - "dark"
   - "late-night"
 featured: false
 active: true
 related_releases: []
 ---
 
-Part 1 of the two-part Deep Forest Bass mixtape. Embers is 54 minutes of bass music from Dyson Hope, with tracks from CØNTRA, Hullabalo0, kLL sMTH, Mr. Bill, Nitepunk, G-Space, and more.
+The darker side of psychedelic bass music.
+
+Honeycomb & HerShe - Spicy
+Wolf'd - Corrupted
+G-Space & Vide - Shattered
+Snugg- Que Rico
+Medicine Place & MixedMind - Hazard Sound
+Crawdad Sniper - Biotwang
+Nitepunk - Umbra
+Rotophonix - Sol Good
+Mr. Bill & kLL sMTH - Useless & Nasty
+Contra - Double
+Skope - Dutty VIP
+Riot Ten - Bass Pop
+Hobi - Dyno
+kLL sMTH - G-WAGON
+Jake Penn & Joe Ford - Packs
+Hullabalo0 - STBO.exe
+Contra - Chopski
+HullabaloO - Burning Up
+Jaxon Wild - Apshad
+Fellsius - 30hz
+Contra - Mumbo Jumbo
+Just a Gent - WTFU
+Kurei - Bussin'
+Hullabalo0 - Bad Guy
+Gallium & Skysia - Ivory
+GRIMWERX & Trip B - Bounce
+Contra - Lost in the East
+MeSo & SAGZ - Order
