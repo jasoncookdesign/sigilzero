@@ -44,7 +44,7 @@ Chmura & Saturna - Kodama
 Orenda - Nocturne
 illoh & Mfinity - Mindstate
 Orenda - Twilight Pulse
-Dagz & Lowcation - Pleiadians
+Daggz & Lowcation - Pleiadians
 illoh - Canmore Ceremony
 illoh - Canmore Ceremony (Orenda Remix)
 Contra - Shantique

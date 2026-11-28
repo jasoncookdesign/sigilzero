@@ -25,7 +25,7 @@ The darker side of psychedelic bass music.
 Honeycomb & HerShe - Spicy
 Wolf'd - Corrupted
 G-Space & Vide - Shattered
-Snugg- Que Rico
+Snugg - Que Rico
 Medicine Place & MixedMind - Hazard Sound
 Crawdad Sniper - Biotwang
 Nitepunk - Umbra
@@ -33,13 +33,13 @@ Rotophonix - Sol Good
 Mr. Bill & kLL sMTH - Useless & Nasty
 Contra - Double
 Skope - Dutty VIP
-Riot Ten - Bass Pop
+Riot Ten - Bass Bop
 Hobi - Dyno
 kLL sMTH - G-WAGON
 Jake Penn & Joe Ford - Packs
 Hullabalo0 - STBO.exe
 Contra - Chopski
-HullabaloO - Burning Up
+Hullabalo0 - Burning Up
 Jaxon Wild - Apshad
 Fellsius - 30hz
 Contra - Mumbo Jumbo
