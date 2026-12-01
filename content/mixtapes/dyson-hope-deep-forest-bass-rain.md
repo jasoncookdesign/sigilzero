@@ -7,7 +7,7 @@ event_name: ""
 date: "2026-11-28"
 location: ""
 platform: "soundcloud"
-embed_url: "https://soundcloud.com/dyson-hope/forest-bass-music-rain"
+embed_url: "https://soundcloud.com/dyson-hope/deep-forest-bass-rain"
 cover_image: "/assets/images/mixtapes/dyson-hope-deep-forest-bass-rain.jpg"
 duration_minutes: 52
 genres: 

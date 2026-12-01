@@ -9,7 +9,7 @@ test("mixtape description keeps its line breaks", async ({ page }) => {
   expect(lines.slice(0, 4)).toEqual([
     "The darker side of psychedelic bass music.",
     "",
-    "Honeycomb & HerShe - Spicy",
     "Wolf'd - Corrupted",
+    "G-Space & Vide - Shattered",
   ]);
 });
