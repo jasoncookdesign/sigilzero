@@ -7,9 +7,9 @@ event_name: ""
 date: "2026-11-28"
 location: ""
 platform: "soundcloud"
-embed_url: "https://soundcloud.com/dyson-hope/forest-bass-music-embers"
+embed_url: "https://soundcloud.com/dyson-hope/deep-forest-bass-embers"
 cover_image: "/assets/images/mixtapes/dyson-hope-deep-forest-bass-embers.jpg"
-duration_minutes: 54
+duration_minutes: 53
 genres: 
   - "Bass Music"
 moods: 
@@ -22,7 +22,6 @@ related_releases: []
 
 The darker side of psychedelic bass music.
 
-Honeycomb & HerShe - Spicy
 Wolf'd - Corrupted
 G-Space & Vide - Shattered
 Snugg - Que Rico
